@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; media-src 'self'; connect-src 'self' http://localhost:8080; base-uri 'none'; form-action 'self'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<title>ENGLISH LAB – Learn English from A1 to C1</title>
+<meta name="description" content="Free English learning platform for students, from A1 to C1.">
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="topbar">
+  <a class="brand" href="index.html"><span id="brand-logo"></span><span id="brand-name">ENGLISH LAB</span></a>
+  <nav class="nav" aria-label="Main">
+    <a href="#levels-h">Levels</a><a href="#skills-h">Skills</a><a href="#login">Log in</a><a href="teacher.html">Teacher</a><a href="privacy.html">Privacy</a>
+    <button type="button" id="theme-btn">Dark / light</button>
+  </nav>
+</header>
+<main id="main" class="container">
+  <section class="hero">
+    <div>
+      <h1>Learn English your way — from A1 to C1</h1>
+      <p class="lead">Read, listen, write, master grammar and vocabulary, and discover English-speaking cultures. Earn XP, collect badges, and see your progress grow.</p>
+      <p class="lead fr">Progresse à ton rythme, quel que soit ton niveau de départ.</p>
+      <p><a class="btn" href="#login">Log in</a> <a class="btn secondary" href="student.html?guest=1">Try without an account</a> <a class="btn secondary" id="continue" href="student.html" hidden>Continue</a></p>
+    </div>
+    <svg viewBox="0 0 320 300" role="img" aria-label="A friendly laboratory flask with floating letters">
+      <circle cx="160" cy="150" r="130" fill="#ebeaff"/>
+      <path d="M130 40h60v16h-12v56l60 100a22 22 0 0 1-19 33H101a22 22 0 0 1-19-33l60-100V56h-12z" fill="#fff" stroke="#4f46c8" stroke-width="8" stroke-linejoin="round"/>
+      <path d="M104 185h112l28 46a14 14 0 0 1-12 22H88a14 14 0 0 1-12-22z" fill="#12a594"/>
+      <circle cx="140" cy="215" r="9" fill="#fff"/><circle cx="178" cy="228" r="6" fill="#ffc23d"/><circle cx="200" cy="205" r="5" fill="#fff"/>
+      <text x="40" y="90" font-size="38" font-weight="800" fill="#e8465a" font-family="sans-serif">A</text>
+      <text x="245" y="70" font-size="34" font-weight="800" fill="#4f46c8" font-family="sans-serif">B</text>
+      <text x="262" y="160" font-size="40" font-weight="800" fill="#12a594" font-family="sans-serif">C</text>
+      <text x="34" y="190" font-size="30" font-weight="800" fill="#b5760a" font-family="sans-serif">1</text>
+    </svg>
+  </section>
+
+  <h2 id="levels-h">Choose your level</h2>
+  <div id="levels" class="grid cols-5"></div>
+
+  <h2 id="skills-h">Choose your skill</h2>
+  <div id="skills" class="grid cols-3"></div>
+
+  <section id="login" class="card">
+    <div id="login-card">
+      <h2>Student login <span class="muted fr">/ Connexion élève</span></h2>
+      <p class="muted">Use the ID and password given by your teacher. <span class="fr">Utilise l'identifiant et le mot de passe donnés par ton enseignante.</span></p>
+      <form id="login-form" autocomplete="on">
+        <label for="username">ID (example: brave-lynx-1234)</label>
+        <input id="username" name="username" type="text" autocomplete="username" autocapitalize="off" spellcheck="false" required>
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" required>
+        <p id="login-err" class="error-msg" role="alert"></p>
+        <button class="btn" type="submit">Log in</button>
+      </form>
+    </div>
+    <p class="notice info">No name, email or date of birth is asked. Your teacher gives you a pseudonymous ID. <a href="privacy.html">Read how your data is protected.</a></p>
+  </section>
+</main>
+<footer class="site">ENGLISH LAB · Scores are indicative and are not an official CEFR certification.</footer>
+<noscript><p class="container">This site needs JavaScript to work.</p></noscript>
+<script type="module" src="js/home.js"></script>
+</body>
+</html>
